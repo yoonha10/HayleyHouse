@@ -71,7 +71,8 @@
   }
   h1{
     font-family:var(--head);font-weight:600;letter-spacing:-.5px;
-    font-size:clamp(34px,5.4vw,58px);line-height:1.15;margin:0 auto 20px;max-width:16em;
+    font-size:clamp(34px,5.4vw,58px);line-height:1.15;margin:0 auto 20px;max-width:14em;
+    text-wrap:balance;
   }
   h1 em{font-style:normal;color:var(--pink-deep)}
   .lede{max-width:33em;margin:0 auto 30px;color:var(--soft);font-size:18px}
@@ -113,12 +114,15 @@
     position:relative;border-radius:var(--radius);overflow:hidden;
     border:1px solid var(--line);background:var(--paper);
     text-decoration:none;display:block;
+    transition:transform .25s ease,box-shadow .25s ease;
   }
-  .collection img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .5s ease}
+  .collection:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(120,102,86,.12)}
+  .collection img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+  .collection.sheep img{object-position:50% 80%}
   .collection:hover img{transform:scale(1.035)}
-  .collection .txt{position:absolute;inset:auto 0 0 0;padding:26px;background:linear-gradient(to top,rgba(60,50,42,.62),rgba(60,50,42,0))}
-  .collection h3{font-family:var(--head);font-size:23px;font-weight:600;color:#fff9f3;margin:0 0 4px}
-  .collection p{margin:0;color:#f6e9df;font-size:14.5px}
+  .collection .txt{padding:20px 24px 24px;background:var(--paper)}
+  .collection h3{font-family:var(--head);font-size:21px;font-weight:600;color:var(--ink);margin:0 0 4px}
+  .collection p{margin:0;color:var(--soft);font-size:14.5px}
 
   /* ---------- gallery ---------- */
   .gallery{columns:3;column-gap:20px}
@@ -208,7 +212,7 @@
         <p>Each collection begins as a single illustration and is carried across a whole set of goods — from a sticker on a laptop to a print on the wall.</p>
       </div>
       <div class="collections">
-        <a class="collection" href="#work">
+        <a class="collection sheep" href="#work">
           <img src="assets/sheep-meadow-summer.jpg" alt="Pastel Sheep collection — sheep in a summer meadow">
           <div class="txt">
             <h3>Pastel Sheep</h3>
