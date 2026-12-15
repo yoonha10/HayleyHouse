@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HayleyHouse — Cozy Illustrations &amp; Stationery Goods</title>
+<meta name="description" content="HayleyHouse is a small illustration studio making cozy pastel artwork — the Pastel Sheep and Cozy Cat Café collections, printed on stickers, tees, totes, mugs and more.">
+<meta name="author" content="HayleyHouse">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HayleyHouse — Cozy Illustrations &amp; Stationery Goods">
+<meta property="og:description" content="Pastel sheep, sleepy cats and gentle seasonal lettering, drawn into stickers, stationery and everyday goods.">
+<meta property="og:image" content="assets/cover.jpg">
+<link rel="icon" href="assets/avatar.png">
+<link rel="apple-touch-icon" href="assets/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fdf8f2;
+    --paper:#fffdfa;
+    --ink:#4b4239;
+    --soft:#7d7269;
+    --line:#ece0d4;
+    --pink:#f2bfcd;
+    --pink-deep:#d98ea3;
+    --sage:#b3c7ab;
+    --butter:#f7e6bd;
+    --radius:22px;
+    --head:"Quicksand","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    --body:"Nunito Sans","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(253,248,242,.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+  .brand img{width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
+  .brand span{
+    font-family:var(--head);font-weight:700;font-size:21px;letter-spacing:.2px;
+  }
+  nav{display:flex;gap:26px;font-family:var(--head);font-size:15px;font-weight:500}
+  nav a{text-decoration:none;color:var(--soft);transition:color .2s}
+  nav a:hover{color:var(--ink)}
+  @media(max-width:640px){nav{display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 0;text-align:center}
+  .eyebrow{
+    font-family:var(--head);font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--pink-deep);font-weight:600;margin:0 0 18px;
+  }
+  h1{
+    font-family:var(--head);font-weight:600;letter-spacing:-.5px;
+    font-size:clamp(34px,5.4vw,58px);line-height:1.15;margin:0 auto 20px;max-width:16em;
+  }
+  h1 em{font-style:normal;color:var(--pink-deep)}
+  .lede{max-width:33em;margin:0 auto 30px;color:var(--soft);font-size:18px}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:46px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:var(--head);font-weight:600;font-size:15px;
+    padding:13px 26px;border-radius:999px;text-decoration:none;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--ink);color:#fff8f1;box-shadow:0 8px 20px rgba(75,66,57,.18)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(75,66,57,.24)}
+  .btn-ghost{border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+  .btn-ghost:hover{transform:translateY(-2px);background:#fff}
+
+  .banner{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 18px 44px rgba(120,102,86,.10);
+  }
+  .banner img{width:100%;aspect-ratio:4/1;object-fit:cover}
+
+  /* ---------- section basics ---------- */
+  section{padding:88px 0}
+  .sec-head{margin-bottom:38px;max-width:34em}
+  h2{
+    font-family:var(--head);font-weight:600;font-size:clamp(25px,3.2vw,34px);
+    margin:0 0 10px;letter-spacing:-.2px;
+  }
+  .sec-head p{margin:0;color:var(--soft)}
+  .kicker{
+    font-family:var(--head);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--pink-deep);font-weight:600;margin:0 0 12px;
+  }
+
+  /* ---------- collections ---------- */
+  .collections{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:760px){.collections{grid-template-columns:1fr}}
+  .collection{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);background:var(--paper);
+    text-decoration:none;display:block;
+  }
+  .collection img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .5s ease}
+  .collection:hover img{transform:scale(1.035)}
+  .collection .txt{position:absolute;inset:auto 0 0 0;padding:26px;background:linear-gradient(to top,rgba(60,50,42,.62),rgba(60,50,42,0))}
+  .collection h3{font-family:var(--head);font-size:23px;font-weight:600;color:#fff9f3;margin:0 0 4px}
+  .collection p{margin:0;color:#f6e9df;font-size:14.5px}
+
+  /* ---------- gallery ---------- */
+  .gallery{columns:3;column-gap:20px}
+  @media(max-width:900px){.gallery{columns:2}}
+  @media(max-width:560px){.gallery{columns:1}}
+  figure{
+    margin:0 0 20px;break-inside:avoid;border-radius:16px;overflow:hidden;
+    background:var(--paper);border:1px solid var(--line);
+    box-shadow:0 6px 18px rgba(120,102,86,.06);
+  }
+  figure img{width:100%;transition:transform .5s ease}
+  figure:hover img{transform:scale(1.03)}
+  figcaption{padding:12px 16px 15px;font-size:14px;color:var(--soft);line-height:1.5}
+  figcaption b{display:block;font-family:var(--head);font-weight:600;font-size:15px;color:var(--ink)}
+
+  /* ---------- about ---------- */
+  .about{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+  @media(max-width:760px){.about{grid-template-columns:1fr;gap:30px;text-align:center}}
+  .about .portrait{width:100%;max-width:300px;border-radius:50%;border:6px solid #fff;box-shadow:0 14px 34px rgba(120,102,86,.14);margin:0 auto}
+  .about p{color:var(--soft)}
+  .about p:last-child{margin-bottom:0}
+  .about .sig{font-family:var(--head);font-weight:600;color:var(--ink);margin-top:18px}
+
+  /* ---------- shop band ---------- */
+  .band{
+    background:linear-gradient(135deg,#fdeef1 0%,#f7f0e2 55%,#eef3e9 100%);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    text-align:center;
+  }
+  .band h2{margin-bottom:12px}
+  .band p{max-width:30em;margin:0 auto 28px;color:var(--soft)}
+
+  /* ---------- footer ---------- */
+  footer{padding:42px 0 54px;text-align:center;color:var(--soft);font-size:14px}
+  .sheep-line{display:flex;justify-content:center;gap:8px;margin-bottom:16px;opacity:.75}
+  .sheep-line span{width:6px;height:6px;border-radius:50%;background:var(--pink)}
+  .sheep-line span:nth-child(2){background:var(--butter)}
+  .sheep-line span:nth-child(3){background:var(--sage)}
+  footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+  footer a:hover{border-color:var(--ink)}
+  .copy{margin-top:8px;font-size:13px;letter-spacing:.03em}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <img src="assets/avatar.png" alt="HayleyHouse sheep logo">
+      <span>HayleyHouse</span>
+    </a>
+    <nav>
+      <a href="#collections">Collections</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="https://www.redbubble.com/people/HayleyHouse/shop" target="_blank" rel="noopener">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <div class="wrap hero">
+    <p class="eyebrow">Illustration studio · Busan, Korea</p>
+    <h1>Cozy illustrations for <em>everyday things</em></h1>
+    <p class="lede">
+      HayleyHouse makes soft, pastel artwork — fluffy sheep in a meadow, cats dozing over a latte,
+      and gentle lettering for the turn of the year — and prints it on stickers, stationery,
+      tees, totes and mugs.
+    </p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://www.redbubble.com/people/HayleyHouse/shop" target="_blank" rel="noopener">Visit the shop →</a>
+      <a class="btn btn-ghost" href="#work">See the artwork</a>
+    </div>
+    <div class="banner">
+      <img src="assets/cover.jpg" alt="A soft pastel sheep meadow with a fence and little sheep under a summer sky">
+    </div>
+  </div>
+
+  <!-- collections -->
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Collections</p>
+        <h2>Two little worlds, one soft palette</h2>
+        <p>Each collection begins as a single illustration and is carried across a whole set of goods — from a sticker on a laptop to a print on the wall.</p>
+      </div>
+      <div class="collections">
+        <a class="collection" href="#work">
+          <img src="assets/sheep-meadow-summer.jpg" alt="Pastel Sheep collection — sheep in a summer meadow">
+          <div class="txt">
+            <h3>Pastel Sheep</h3>
+            <p>Meadows in summer and snow, four-leaf clovers and lucky stars.</p>
+          </div>
+        </a>
+        <a class="collection" href="#work">
+          <img src="assets/cat-latte.jpg" alt="Cozy Cat Café collection — a cream cat holding a latte">
+          <div class="txt">
+            <h3>Cozy Cat Café</h3>
+            <p>Sleepy cats, warm cups and croissants, drawn in creamy watercolour tones.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- gallery -->
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Selected work</p>
+        <h2>From the studio</h2>
+        <p>A few favourites from both collections and the seasonal new-year series.</p>
+      </div>
+      <div class="gallery">
+
+        <figure>
+          <img src="assets/cat-latte.jpg" alt="A cream cat hugging a latte with heart latte art, a croissant beside it" loading="lazy">
+          <figcaption><b>Latte Cat</b>Cozy Cat Café Collection</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/sheep-meadow-summer.jpg" alt="Two little sheep in a green meadow under a pale blue summer sky" loading="lazy">
+          <figcaption><b>Sheep Meadow, Summer</b>Pastel Sheep Collection · background</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/cat-books.jpg" alt="A calico cat asleep on a stack of old books beside a monstera plant and a teacup" loading="lazy">
+          <figcaption><b>Bookshelf Nap</b>Cozy Cat Café Collection</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/ny2027-sheep.jpg" alt="A pastel sheep in a hanbok holding a Happy New Year 2027 sign with clovers" loading="lazy">
+          <figcaption><b>Happy New Year 2027</b>New Year series · sticker</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/sheep-meadow-winter.jpg" alt="Two sheep in knitted scarves on a snowy hillside with a little barn and snowy pines" loading="lazy">
+          <figcaption><b>Sheep Meadow, Winter</b>Pastel Sheep Collection · background</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/cat-pattern.jpg" alt="A repeating pattern of cats, coffee cups and croissants on a cream background" loading="lazy">
+          <figcaption><b>Café Cat Pattern</b>Cozy Cat Café Collection · repeat pattern</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/goodbye2026-hello2027.jpg" alt="A horse in a 2026 scarf and a sheep in a 2027 scarf waving together" loading="lazy">
+          <figcaption><b>Goodbye 2026, Hello 2027</b>New Year series</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/ny2027-numbers.jpg" alt="A fluffy sheep with a flower clip beside big pastel 2027 numbers and clovers" loading="lazy">
+          <figcaption><b>2027 Pastel Numbers</b>New Year series</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/saehae-bok.jpg" alt="Korean calligraphy reading 새해 복 많이 받으세요 in black ink with gold sparkles on soft pink" loading="lazy">
+          <figcaption><b>새해 복 많이 받으세요</b>Korean New Year lettering</figcaption>
+        </figure>
+
+        <figure>
+          <img src="assets/adieu-hello-lettering.jpg" alt="Hand-drawn script lettering reading Adieu 2026 Hello 2027 in pink" loading="lazy">
+          <figcaption><b>Adieu 2026, Hello 2027</b>New Year series · lettering</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <img class="portrait" src="assets/avatar.png" alt="HayleyHouse studio mark — a sheep holding a four-leaf clover">
+      <div>
+        <p class="kicker">About</p>
+        <h2>Hello, I'm the maker behind HayleyHouse</h2>
+        <p>
+          HayleyHouse is a one-person studio in Busan, South Korea. I draw small, quiet things —
+          sheep in a meadow, a cat asleep on a stack of books, a cup of coffee still warm — and turn
+          them into artwork you can actually live with: stickers, postcards, stationery, tote bags,
+          mugs and prints.
+        </p>
+        <p>
+          The palette stays soft on purpose: cream, butter yellow, blush pink and sage. Every design
+          is made digitally and prepared for print by hand, so the colours stay gentle on fabric and
+          paper alike.
+        </p>
+        <p class="sig">— Yoonha, HayleyHouse</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- shop -->
+  <section class="band">
+    <div class="wrap">
+      <p class="kicker">Shop</p>
+      <h2>Find HayleyHouse on Redbubble</h2>
+      <p>Stickers, tees, totes, mugs, phone cases and art prints — each design printed on demand and shipped worldwide.</p>
+      <a class="btn btn-primary" href="https://www.redbubble.com/people/HayleyHouse/shop" target="_blank" rel="noopener">redbubble.com/people/HayleyHouse →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="sheep-line"><span></span><span></span><span></span></div>
+    <p style="margin:0">
+      HayleyHouse · Cozy Illustrations &amp; Stationery Goods ·
+      <a href="https://www.redbubble.com/people/HayleyHouse/shop" target="_blank" rel="noopener">Redbubble shop</a>
+    </p>
+    <p class="copy">© HayleyHouse. All artwork and designs are the property of HayleyHouse. Please do not reproduce without permission.</p>
+  </div>
+</footer>
+
+</body>
+</html>
